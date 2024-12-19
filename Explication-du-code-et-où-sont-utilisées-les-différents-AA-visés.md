@@ -1,6 +1,6 @@
 ### Explication du Code et Utilisation des Compétences
 
-Le code présenté met en pratique plusieurs concepts avancés de Python, illustrant les compétences spécifiées. Voici une explication détaillée :
+Le code présenté met en pratique plusieurs concepts avancés de Python, illustrant les compétences spécifiées.
 
 ---
 
