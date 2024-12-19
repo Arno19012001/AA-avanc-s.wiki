@@ -7,5 +7,5 @@ Dans ma vidéo je dis que la méthode ```valider_nombres_pairs``` retourne les n
 
 ### Utilisation de l'IA : 
 
-J'ai utilisé l'IA pour m'aider à comprendre les différents concepts et fonctionnalités que je ne connaissais pas de base. Elle m'a aussi permis de m'aider à rédiger mon code et à corriger quelques problèmes que j'ai pu rencontrer lors de l'exécution/la rédaction de mon code.
+J'ai utilisé l'IA pour m'aider à comprendre les différents concepts et fonctionnalités que je ne connaissais pas de base. Elle m'a aussi aidé à rédiger mon code et à corriger quelques problèmes que j'ai pu rencontrer lors de l'exécution/la rédaction de mon code.
 
