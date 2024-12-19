@@ -4,7 +4,7 @@ Le code présenté met en pratique plusieurs concepts avancés de Python, illust
 
 ---
 
-#### **Compétence 1 : Utiliser des décorateurs**
+#### **PY2-1 : Utiliser des décorateurs**
 
 - **Utilisation dans le code :**
   Le décorateur `@decorateur_exemple` est appliqué à la fonction `dire_bonjour`. Il ajoute un comportement avant et après l’exécution de la fonction principale, sans modifier directement son code.
@@ -27,7 +27,7 @@ Le code présenté met en pratique plusieurs concepts avancés de Python, illust
 
 ---
 
-#### **Compétence 2 : Utiliser des générateurs**
+#### **PY2-2 : Utiliser des générateurs**
 
 - **Utilisation dans le code :**
   La fonction `generer_nombres` utilise le mot-clé `yield` pour produire des valeurs une par une.
@@ -42,7 +42,7 @@ Le code présenté met en pratique plusieurs concepts avancés de Python, illust
 
 ---
 
-#### **Compétence 5 : Utiliser des expressions régulières**
+#### **PY2-5 : Utiliser des expressions régulières**
 
 - **Utilisation dans le code :**
   La fonction `valider_email` utilise une expression régulière pour vérifier si une adresse email est valide.
@@ -62,7 +62,7 @@ Le code présenté met en pratique plusieurs concepts avancés de Python, illust
 
 ---
 
-#### **Compétence 6 : Utiliser des fonctionnalités avancées et originales de Python**
+#### **PY2_6 : Utiliser des fonctionnalités avancées et originales de Python**
 
 - **Utilisation dans le code :**
   Deux fonctionnalités avancées sont démontrées ici :
